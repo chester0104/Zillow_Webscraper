@@ -1,0 +1,5 @@
+PyQt5>=5.15
+selenium>=4.10
+undetected-chromedriver>=3.5
+beautifulsoup4>=4.11
+pandas>=1.5
